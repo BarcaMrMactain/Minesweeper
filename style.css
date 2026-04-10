@@ -1,0 +1,135 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(
+    rgb(255, 0, 0),
+    rgb(1, 251, 1),
+    rgb(0, 47, 255)
+  );
+  background-size: 400% 400%;
+  animation: gradientAnimation 10s alternate infinite;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-align: center;
+}
+
+#header {
+  size: bold 100px;
+}
+
+#h1 {
+  size: bold 100px;
+}
+
+@keyframes gradientAnimation {
+  from {
+    background-position: 100%;
+  }
+  to {
+    background-position: 0% 20%;
+  }
+}
+
+nav {
+  height: 75px;
+}
+
+nav ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  text-align: center;
+  padding: 25px;
+}
+
+nav ul li {
+  display: inline;
+  padding: 0 10px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: rgb(255, 0, 0);
+  font-weight: bold;
+  font-size: 30px;
+  text-shadow: 1px 1px 1px black;
+  transition: 0.5s ease-in-out;
+  padding-left: 10px;
+}
+/* #endregion */
+
+#section_1 {
+  height: 1100px;
+}
+
+#game {
+  display: grid;
+  grid-template-columns: repeat(10, 30px);
+  grid-template-rows: repeat(10, 30px);
+  margin: 20px auto;
+  gap: 2px;
+  width: fit-content;
+}
+
+.cell {
+  width: 30px;
+  height: 30px;
+  background: #ccc;
+  border: 1px solid #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cell.revealed {
+  background: #eee;
+  cursor: default;
+}
+
+.cell.mine {
+  background: red;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#box_1 {
+  width: 80%;
+  min-height: 470px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: 5px solid rgb(157, 0, 0);
+  border-radius: 5%;
+  margin-top: 50px;
+  margin-left: 97px;
+  box-shadow: 10px 10px 10px black;
+  padding: 5px;
+}
+
+#box_2 {
+  width: 80%;
+  height: 470px;
+  outline: 5px solid rgb(157, 0, 0);
+  box-shadow: 10px 10px 10px black;
+  background-color: rgba(255, 255, 255, 0.5);
+  margin-left: 97px;
+  margin-top: 40px;
+  border-radius: 5%;
+  padding: 5px;
+  margin-bottom: 100px;
+}
+
+footer {
+  height: 100px;
+  margin-top: 80px;
+}
+
+.container {
+  width: 1020px;
+  margin: auto;
+}
